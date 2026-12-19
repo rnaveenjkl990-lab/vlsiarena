@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "projects": {
+    "aes-ecc-galois-field-gf-2-8-multiplier-with-sideband-command-channel-functional-coverage-verification": {
+      "project": {
+        "title": "AES/ECC Galois-Field GF(2^8) Multiplier with Sideband Command Channel (Functional Coverage Verification)",
+        "category": "Functional Coverage",
+        "moduleName": "aes_ecc_gf256_mult",
+        "difficulty": "Advanced",
+        "simulator": "Verilator",
+        "testsPassed": 8,
+        "testsTotal": 8,
+        "score": 100,
+        "completedAt": "2026-12-19T17:36:28Z"
+      },
+      "files": {
+        "README.md": "ffd8fe0d8a56d0c3743e0cb1c778ee8272416f50",
+        "rtl/aes_ecc_gf256_mult.sv": "54b5be9fb62ad2a53995b961876836eb461cdf34",
+        "tb/testbench.sv": "b40b19486ea0f2cfae676f80e2b53c7b0c40edc4"
+      }
+    }
+  }
+}
